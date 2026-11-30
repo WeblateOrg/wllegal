@@ -11,10 +11,10 @@ msgstr ""
 "Project-Id-Version: Hosted Weblate Legal\n"
 "Report-Msgid-Bugs-To: https://hosted.weblate.org/projects/weblate/legal/\n"
 "POT-Creation-Date: 2026-11-27 18:26-0600\n"
-"PO-Revision-Date: 2026-11-14 07:51+0000\n"
+"PO-Revision-Date: 2026-12-01 10:06+0000\n"
 "Last-Translator: fserrador <fserrador@users.noreply.hosted.weblate.org>\n"
-"Language-Team: Spanish <https://hosted.weblate.org/projects/weblate/legal/es/"
-">\n"
+"Language-Team: Spanish <https://hosted.weblate.org/projects/weblate/legal/"
+"es/>\n"
 "Language: es\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -24,17 +24,19 @@ msgstr ""
 
 #: wllegal/templates/legal/documents/contracts.html:4
 msgid "Subcontractors in Accordance with Art. 28 GDPR"
-msgstr "Subcontratistas de acuerdo al art. 28 del RGPD"
+msgstr "Sub‐contratistas de acuerdo al art. 28 del RGPD"
 
 #: wllegal/templates/legal/documents/contracts.html:10
 msgid ""
 "Hosts Weblate’s infrastructure, including the data stored and processed on "
 "that infrastructure."
 msgstr ""
+"Aloja la infraestructura de Weblate, incluidos los datos almacenados y "
+"procesados en dicha infraestructura."
 
 #: wllegal/templates/legal/documents/contracts.html:15
 msgid "Processes only payment data for users who make a purchase."
-msgstr ""
+msgstr "Solo procesa los datos de pago de los usuarios que realizan una compra."
 
 #: wllegal/templates/legal/documents/contracts.html:21
 msgid ""
@@ -42,6 +44,10 @@ msgid ""
 "Personal information is scrubbed from this monitoring data. Users may choose "
 "to include contact information when submitting a report."
 msgstr ""
+"Gestiona Sentry, que recopila errores de producción y métricas de "
+"rendimiento. La información personal se elimina de estos datos de "
+"monitorización. Los usuarios pueden optar por incluir información de "
+"contacto al enviar un parte."
 
 #: wllegal/templates/legal/documents/contracts.html:26
 msgid "Status as of May 2024."
@@ -52,7 +58,7 @@ msgid ""
 "The Privacy Policy document is legally binding in English; translations are "
 "provided for your convenience."
 msgstr ""
-"El documento de Directiva de privacidad es jurídicamente vinculante en "
+"El documento de Directiva de Privacidad es jurídicamente vinculante en "
 "inglés, las traducciones se proporcionan para su conveniencia."
 
 #: wllegal/templates/legal/documents/privacy.html:6
@@ -193,16 +199,16 @@ msgid ""
 "fulfilling the Provider's legal obligations under Article 6(1)(c) of the "
 "GDPR,"
 msgstr ""
-"cumplir con las obligaciones legales del Proveedor en virtud del artículo 6 "
-"(1) (c) del RGPD,"
+"cumplir con las obligaciones legales del Proveedor en virtud del artículo 6"
+"(1)(c) del RGPD,"
 
 #: wllegal/templates/legal/documents/privacy.html:68
 msgid ""
 "the legitimate interests of the Provider under Article 6(1)(f) of the GDPR, "
 "and in selected cases also"
 msgstr ""
-"los intereses legítimos del Proveedor según el artículo 6 (1) (f) del RGPD, "
-"y en casos seleccionados también"
+"los intereses legítimos del Proveedor según el Artículo 6(1)(f) del RGPD, y "
+"en casos seleccionados también"
 
 #: wllegal/templates/legal/documents/privacy.html:71
 msgid "consent granted by the User under Article 6(1)(a) of the GDPR."
@@ -236,7 +242,7 @@ msgid ""
 "GitHub, X, and others),"
 msgstr ""
 "apodo(s) (incluyendo cualquier plataforma vinculada voluntariamente como "
-"Liberapay, GitHub, X y otros),"
+"Liberapay, GitHub, X, y otros),"
 
 #: wllegal/templates/legal/documents/privacy.html:93
 msgid "User's avatar,"
