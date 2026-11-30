@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Hosted Weblate Legal\n"
 "Report-Msgid-Bugs-To: https://hosted.weblate.org/projects/weblate/legal/\n"
 "POT-Creation-Date: 2026-11-27 18:26-0600\n"
-"PO-Revision-Date: 2026-11-24 23:01+0000\n"
+"PO-Revision-Date: 2026-11-30 15:56+0000\n"
 "Last-Translator: Stuart Swales <skswales@users.noreply.hosted.weblate.org>\n"
 "Language-Team: English (United Kingdom) <https://hosted.weblate.org/projects/"
 "weblate/legal/en_GB/>\n"
@@ -28,10 +28,12 @@ msgid ""
 "Hosts Weblate’s infrastructure, including the data stored and processed on "
 "that infrastructure."
 msgstr ""
+"Hosts Weblate’s infrastructure, including the data stored and processed on "
+"that infrastructure."
 
 #: wllegal/templates/legal/documents/contracts.html:15
 msgid "Processes only payment data for users who make a purchase."
-msgstr ""
+msgstr "Processes only payment data for users who make a purchase."
 
 #: wllegal/templates/legal/documents/contracts.html:21
 msgid ""
@@ -39,6 +41,9 @@ msgid ""
 "Personal information is scrubbed from this monitoring data. Users may choose "
 "to include contact information when submitting a report."
 msgstr ""
+"Operates Sentry, which collects production errors and performance metrics. "
+"Personal information is scrubbed from this monitoring data. Users may choose "
+"to include contact information when submitting a report."
 
 #: wllegal/templates/legal/documents/contracts.html:26
 msgid "Status as of May 2024."
