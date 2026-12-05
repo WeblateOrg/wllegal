@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Hosted Weblate Legal\n"
 "Report-Msgid-Bugs-To: https://hosted.weblate.org/projects/weblate/legal/\n"
-"POT-Creation-Date: 2026-11-27 18:26-0600\n"
+"POT-Creation-Date: 2026-12-05 00:56-0600\n"
 "PO-Revision-Date: 2026-11-30 03:51+0000\n"
 "Last-Translator: stojkovskistefan <stefanstojkovski@gmail.com>\n"
 "Language-Team: Macedonian <https://hosted.weblate.org/projects/weblate/legal/"
@@ -205,7 +205,8 @@ msgstr ""
 
 #: wllegal/templates/legal/documents/privacy.html:71
 msgid "consent granted by the User under Article 6(1)(a) of the GDPR."
-msgstr "согласност дадена од Корисникот според член 6 став 1 точка (а) од GDPR."
+msgstr ""
+"согласност дадена од Корисникот според член 6 став 1 точка (а) од GDPR."
 
 #: wllegal/templates/legal/documents/privacy.html:76
 msgid ""
@@ -260,7 +261,8 @@ msgstr "спецификации на Услугата и Производот �
 #: wllegal/templates/legal/documents/privacy.html:105
 msgid ""
 "information about the number of team members of the User and their roles,"
-msgstr "информации за бројот на членови на тимот на Корисникот и нивните улоги,"
+msgstr ""
+"информации за бројот на членови на тимот на Корисникот и нивните улоги,"
 
 #: wllegal/templates/legal/documents/privacy.html:108
 msgid ""
@@ -408,8 +410,8 @@ msgstr ""
 "Давателот и/или за објавување на Личните податоци на Корисникот во врска со "
 "донација дадена на Давателот. Согласноста може да се повлече во секое време "
 "непосредно во интерфејсот на корисничката сметка, а во случај на согласност "
-"дадена на друг начин, со испраќање барање на <a href=\"mailto:%(address)s\">%"
-"(address)s</a>."
+"дадена на друг начин, со испраќање барање на <a href=\"mailto:"
+"%(address)s\">%(address)s</a>."
 
 #: wllegal/templates/legal/documents/privacy.html:144
 msgid ""
@@ -680,11 +682,11 @@ msgid ""
 "account."
 msgstr ""
 "Корисникот може да ги остварува своите права што произлегуваат од GDPR во "
-"секое време со испраќање е-пошта на <a href=\"mailto:%(address)s\">%(address)"
-"s</a>, како и преку својата Корисничка сметка, бидејќи остварувањето на "
-"повеќето права наведени подолу (особено пристапот до сите обработени Лични "
-"податоци, нивното исправање, ограничување или бришење) може да се "
-"автоматизира преку оваа корисничка сметка."
+"секое време со испраќање е-пошта на <a href=\"mailto:"
+"%(address)s\">%(address)s</a>, како и преку својата Корисничка сметка, "
+"бидејќи остварувањето на повеќето права наведени подолу (особено пристапот "
+"до сите обработени Лични податоци, нивното исправање, ограничување или "
+"бришење) може да се автоматизира преку оваа корисничка сметка."
 
 #: wllegal/templates/legal/documents/privacy.html:244
 msgid ""
@@ -1043,8 +1045,8 @@ msgid ""
 "means personal data as defined in EU Regulation No. 679/2016, entered by the "
 "user into the Service and/or Cookies;"
 msgstr ""
-"значи лични податоци како што се дефинирани во Регулативата на ЕУ бр. 679/"
-"2016, што корисникот ги внел во Услугата и/или Колачињата;"
+"значи лични податоци како што се дефинирани во Регулативата на ЕУ бр. "
+"679/2016, што корисникот ги внел во Услугата и/или Колачињата;"
 
 #: wllegal/templates/legal/documents/tos.html:100
 #: wllegal/templates/legal/documents/tos.html:235
@@ -2387,8 +2389,8 @@ msgstr ""
 "Услугата, подобрување на нејзиниот квалитет, исполнување на законските "
 "обврски, а во одредени случаи и за легитимните интереси на Давателот (на пр. "
 "одржување на безбедноста и интегритетот на серверите) или за испраќање "
-"изборни комерцијални соопштенија, како што е дефинирано во <a href=\"%"
-"(privacy_url)s\">Политиката за приватност</a>."
+"изборни комерцијални соопштенија, како што е дефинирано во <a "
+"href=\"%(privacy_url)s\">Политиката за приватност</a>."
 
 #: wllegal/templates/legal/documents/tos.html:608
 msgid ""
