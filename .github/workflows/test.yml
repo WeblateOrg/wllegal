@@ -51,7 +51,7 @@ jobs:
         version: 0.13.13
     - name: Install pip dependencies
       run: |
-        uv sync --dev
+        uv sync --dev --all-extras
         uv pip install https://github.com/WeblateOrg/weblate/archive/main.zip
     - name: Test with Django
       env:
