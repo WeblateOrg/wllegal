@@ -10,5 +10,20 @@
   "20deef135140c70": "Lizenziert unter GNU GPLv3+",
   "4a1d52c2255e9d7a": "Fehlerhafte Anfrage",
   "a48e6272226de4a5": "Seite nicht gefunden",
-  "86c626d97ecbb2f0": "Serverfehler"
+  "86c626d97ecbb2f0": "Serverfehler",
+  "307ad05271e77333": "Weblate — Fehlerhafte Anfrage",
+  "b690cbcef8d72380": "Wir konnten Ihre Anfrage nicht verarbeiten. Bitte die Adresse überprüfen und erneut versuchen.",
+  "bc12229513e269cc": "Weblate — Zugriff verweigert",
+  "1bb1ec99a92769a4": "Zugriff verweigert",
+  "8b52295075d32580": "Sie haben keine Berechtigung, auf diese Seite zuzugreifen.",
+  "a4ccb033d77500d3": "Weblate — Seite nicht gefunden",
+  "c2fe3801a1a54e5e": "Diese Seite konnte nicht gefunden werden. Bitte die Adresse überprüfen oder einem anderen Link folgen.",
+  "11144187ee735d85": "Weblate — Zeitüberschreitung bei der Anfrage",
+  "3899475b81f2a2a9": "Zeitüberschreitung bei der Anfrage",
+  "53c41eaec17da88f": "Der Server hat Ihre Anfrage nicht rechtzeitig erhalten. Bitte erneut versuchen.",
+  "4edb96331450bfb2": "Weblate — Upload zu groß",
+  "911d363d6adfecd3": "Upload zu groß",
+  "7c73b78faf082f6e": "Diese Datei überschreitet das Upload-Limit. Bitte mit einer kleineren Datei erneut versuchen.",
+  "f3c4898b3bc2dba4": "Weblate — Serverfehler",
+  "606450dbc7f63090": "Auf unserer Seite ist ein Fehler aufgetreten. Bitte später erneut versuchen."
 }
