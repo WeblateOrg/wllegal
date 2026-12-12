@@ -10,5 +10,20 @@
   "404c9a7eb09bf5cf": "Weblate obmedzil počet požiadaviek",
   "4a1d52c2255e9d7a": "Zlá požiadavka",
   "a48e6272226de4a5": "Stránka sa nenašla",
-  "86c626d97ecbb2f0": "Chyba servera"
+  "86c626d97ecbb2f0": "Chyba servera",
+  "307ad05271e77333": "Weblate — Zlá požiadavka",
+  "b690cbcef8d72380": "Vašu požiadavku sa nepodarilo spracovať. Skontrolujte adresu a skúste to znova.",
+  "bc12229513e269cc": "Weblate — Prístup zamietnutý",
+  "1bb1ec99a92769a4": "Prístup zamietnutý",
+  "8b52295075d32580": "Nemáte oprávnenie na prístup k tejto stránke.",
+  "a4ccb033d77500d3": "Weblate — Stránka sa nenašla",
+  "c2fe3801a1a54e5e": "Túto stránku sa nepodarilo nájsť. Skontrolujte adresu alebo použite iný odkaz.",
+  "11144187ee735d85": "Weblate — Časový limit požiadavky vypršal",
+  "3899475b81f2a2a9": "Časový limit požiadavky vypršal",
+  "53c41eaec17da88f": "Server nedostal vašu požiadavku včas. Skúste to znova.",
+  "4edb96331450bfb2": "Weblate — Nahrávaný súbor je príliš veľký",
+  "911d363d6adfecd3": "Nahrávaný súbor je príliš veľký",
+  "7c73b78faf082f6e": "Tento súbor prekračuje limit veľkosti nahrávania. Skúste nahrať menší súbor.",
+  "f3c4898b3bc2dba4": "Weblate — Chyba servera",
+  "606450dbc7f63090": "Na našej strane sa niečo pokazilo. Skúste to znova neskôr."
 }
