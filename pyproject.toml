@@ -151,8 +151,7 @@ preserve_blank_lines = true
 profile = "django"
 
 [tool.djlint.per-file-ignores]
-"wllegal/templates/weblate_503.html" = "H031"
-"wllegal/templates/weblate_50x.html" = "H031"
+"wllegal/templates/weblate_*.html" = "H031"
 
 [tool.isort]
 profile = "black"
