@@ -7,5 +7,8 @@
   "f3e2fd9f17199fd9": "Vous avez lancé des requêtes successives trop rapprochées. Veuillez réessayer plus tard.",
   "cefd423328bbabae": "Limite du nombre d’appels",
   "404c9a7eb09bf5cf": "Seuil limite du nombre d'appels à Weblate",
-  "20deef135140c70": "Sous licence GNU GPLv3+"
+  "20deef135140c70": "Sous licence GNU GPLv3+",
+  "4a1d52c2255e9d7a": "Requête invalide",
+  "a48e6272226de4a5": "Page inexistante",
+  "86c626d97ecbb2f0": "Erreur de serveur"
 }
