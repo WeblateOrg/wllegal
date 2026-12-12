@@ -7,5 +7,8 @@
   "f3e2fd9f17199fd9": "You have made too many requests too quickly. Please try again later.",
   "cefd423328bbabae": "Rate limit",
   "404c9a7eb09bf5cf": "Weblate Rate Limit",
-  "20deef135140c70": "Licensed GNU GPLv3+"
+  "20deef135140c70": "Licensed GNU GPLv3+",
+  "4a1d52c2255e9d7a": "Bad request",
+  "a48e6272226de4a5": "Page not found",
+  "86c626d97ecbb2f0": "Server error"
 }
