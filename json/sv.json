@@ -1,7 +1,7 @@
 {
   "f3e2fd9f17199fd9": "Du har gjort för många förfrågningar för snabbt. Försök igen senare.",
-  "cefd423328bbabae": "Rate-limit",
-  "404c9a7eb09bf5cf": "Weblate Rate-limit",
+  "cefd423328bbabae": "Hastighetsbegränsning",
+  "404c9a7eb09bf5cf": "Weblate – Hastighetsbegränsning",
   "700639553f6a669b": "Villkor och integritet",
   "855aad6254dbc154": "Den här webbplatsen är för närvarande nere för underhåll.",
   "f0a04eec920f8be1": "Pågående underhåll",
@@ -10,5 +10,20 @@
   "20deef135140c70": "Licensierad under GNU GPLv3+",
   "4a1d52c2255e9d7a": "Felaktig begäran",
   "a48e6272226de4a5": "Kunde inte hitta sidan",
-  "86c626d97ecbb2f0": "Serverfel"
+  "86c626d97ecbb2f0": "Serverfel",
+  "307ad05271e77333": "Weblate – Felaktig begäran",
+  "b690cbcef8d72380": "Det gick inte att behandla din begäran. Kontrollera adressen och försök igen.",
+  "bc12229513e269cc": "Weblate – Åtkomst nekad",
+  "1bb1ec99a92769a4": "Åtkomst nekad",
+  "8b52295075d32580": "Du saknar behörighet att öppna den här sidan.",
+  "a4ccb033d77500d3": "Weblate – Sidan hittades inte",
+  "c2fe3801a1a54e5e": "Sidan kunde inte hittas. Kontrollera adressen eller följ en annan länk.",
+  "11144187ee735d85": "Weblate – Begäran tog för lång tid",
+  "3899475b81f2a2a9": "Begäran tog för lång tid",
+  "53c41eaec17da88f": "Servern fick inte din begäran i tid. Försök igen.",
+  "4edb96331450bfb2": "Weblate – Uppladdningen är för stor",
+  "911d363d6adfecd3": "Uppladdningen är för stor",
+  "7c73b78faf082f6e": "Filen överskrider uppladdningsgränsen. Försök med en mindre fil.",
+  "f3c4898b3bc2dba4": "Weblate – Serverfel",
+  "606450dbc7f63090": "Något gick fel hos oss. Försök igen senare."
 }
