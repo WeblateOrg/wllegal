@@ -10,5 +10,20 @@
   "20deef135140c70": "Vydáno pod GNU GPLv3+",
   "4a1d52c2255e9d7a": "Chybný požadavek",
   "a48e6272226de4a5": "Stránka nenalezena",
-  "86c626d97ecbb2f0": "Chyba serveru"
+  "86c626d97ecbb2f0": "Chyba serveru",
+  "307ad05271e77333": "Weblate – Chybný požadavek",
+  "b690cbcef8d72380": "Váš požadavek se nepodařilo zpracovat. Zkontrolujte adresu a zkuste to znovu.",
+  "bc12229513e269cc": "Weblate – Přístup odepřen",
+  "1bb1ec99a92769a4": "Přístup odepřen",
+  "8b52295075d32580": "Nemáte oprávnění k přístupu na tuto stránku.",
+  "a4ccb033d77500d3": "Weblate — Stránka nenalezena",
+  "c2fe3801a1a54e5e": "Tuto stránku se nepodařilo najít. Zkontrolujte adresu nebo použijte jiný odkaz.",
+  "11144187ee735d85": "Weblate – Vypršel časový limit požadavku",
+  "3899475b81f2a2a9": "Vypršel časový limit požadavku",
+  "53c41eaec17da88f": "Server neobdržel váš požadavek včas. Zkuste to prosím znovu.",
+  "4edb96331450bfb2": "Weblate — Nahrávaný soubor je příliš velký",
+  "911d363d6adfecd3": "Nahrávaný soubor je příliš velký",
+  "7c73b78faf082f6e": "Tento soubor překračuje limit pro nahrávání. Zkuste prosím menší soubor.",
+  "f3c4898b3bc2dba4": "Weblate — Chyba serveru",
+  "606450dbc7f63090": "Na naší straně došlo k chybě. Zkuste to prosím později."
 }
