@@ -8,8 +8,8 @@ msgstr ""
 "Project-Id-Version: Hosted Weblate Legal\n"
 "Report-Msgid-Bugs-To: https://hosted.weblate.org/projects/weblate/legal/\n"
 "POT-Creation-Date: 2026-12-11 21:03-0600\n"
-"PO-Revision-Date: 2026-08-22 17:36+0000\n"
-"Last-Translator: SeyhaLite <sok123230@gmail.com>\n"
+"PO-Revision-Date: 2026-12-13 14:03+0000\n"
+"Last-Translator: SeyhaLite <seyhalite@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Khmer (Central) <https://hosted.weblate.org/projects/weblate/"
 "legal/km/>\n"
 "Language: km\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 2026.9.dev0\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 #: wllegal/templates/legal/documents/contracts.html:4
 msgid "Subcontractors in Accordance with Art. 28 GDPR"
@@ -785,7 +785,7 @@ msgstr ""
 
 #: wllegal/templates/legal/documents/tos.html:114
 msgid "Product"
-msgstr ""
+msgstr "ផលិតផល"
 
 #: wllegal/templates/legal/documents/tos.html:117
 msgid ""
@@ -808,7 +808,7 @@ msgstr ""
 
 #: wllegal/templates/legal/documents/tos.html:128
 msgid "Service"
-msgstr ""
+msgstr "សេវាកម្ម"
 
 #: wllegal/templates/legal/documents/tos.html:131
 msgid ""
@@ -838,7 +838,7 @@ msgstr ""
 
 #: wllegal/templates/legal/documents/tos.html:149
 msgid "Translation Memory"
-msgstr "ការចងចាំការបកប្រែ"
+msgstr "អង្គចងចាំការបកប្រែ"
 
 #: wllegal/templates/legal/documents/tos.html:152
 msgid "means an optional translation memory service provided on Weblate;"
