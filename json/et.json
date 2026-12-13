@@ -10,5 +10,20 @@
   "20deef135140c70": "Litsentseeritud GNU GPLv3+ alusel",
   "4a1d52c2255e9d7a": "Vigane päring",
   "a48e6272226de4a5": "Lehekülg puudub",
-  "86c626d97ecbb2f0": "Serveri viga"
+  "86c626d97ecbb2f0": "Serveri viga",
+  "307ad05271e77333": "Weblate - Vigane päring",
+  "bc12229513e269cc": "Weblate - Ligipääs on keelatud",
+  "1bb1ec99a92769a4": "Ligipääs on keelatud",
+  "a4ccb033d77500d3": "Weblate - Lehte ei leidu",
+  "11144187ee735d85": "Weblate - Päring aegus",
+  "3899475b81f2a2a9": "Päring aegus",
+  "4edb96331450bfb2": "Weblate - Üleslaaditud sisu on liiga mahukas",
+  "911d363d6adfecd3": "Üleslaaditud sisu on liiga mahukas",
+  "f3c4898b3bc2dba4": "Weblate - Serveri viga",
+  "606450dbc7f63090": "Midagi läks meie poolel valesti. Palun proovi hiljem uuesti.",
+  "7c73b78faf082f6e": "Selle faili suurus ületab üleslaadimiseks lubatud piiri. Palun proovi väiksema failiga.",
+  "53c41eaec17da88f": "Sinu päring ei jõudnud serverini etteantud aja jooksul. Palun proovi uuesti.",
+  "c2fe3801a1a54e5e": "Me ei suutnud seda lehte leida. Kontrolli aadressi õigsust või lähtu mõnest muust lingist.",
+  "8b52295075d32580": "Sul pole õigusi selle lehe vaatamiseks.",
+  "b690cbcef8d72380": "Me si suutnud sinu päringut töödelda. Kontrolli aadressi õigsust ja proovi uuesti."
 }
