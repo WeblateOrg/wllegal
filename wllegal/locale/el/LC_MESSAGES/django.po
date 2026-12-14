@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: Hosted Weblate Legal\n"
 "Report-Msgid-Bugs-To: https://hosted.weblate.org/projects/weblate/legal/\n"
 "POT-Creation-Date: 2026-12-11 21:03-0600\n"
-"PO-Revision-Date: 2026-12-14 04:03+0000\n"
+"PO-Revision-Date: 2026-12-15 22:51+0000\n"
 "Last-Translator: Jim Kats <jimkats1@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Greek <https://hosted.weblate.org/projects/weblate/legal/el/>"
 "\n"
@@ -765,7 +765,7 @@ msgstr ""
 
 #: wllegal/templates/legal/documents/tos.html:79
 msgid "Hosted Weblate"
-msgstr "Φιλοξενία στο Weblate"
+msgstr "Hosted Weblate"
 
 #: wllegal/templates/legal/documents/tos.html:82
 msgid ""
