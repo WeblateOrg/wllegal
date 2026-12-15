@@ -10,5 +10,20 @@
   "20deef135140c70": "Sous licence GNU GPLv3+",
   "4a1d52c2255e9d7a": "Requête invalide",
   "a48e6272226de4a5": "Page inexistante",
-  "86c626d97ecbb2f0": "Erreur de serveur"
+  "86c626d97ecbb2f0": "Erreur de serveur",
+  "307ad05271e77333": "Weblate — Requête incorrecte",
+  "b690cbcef8d72380": "Votre requête n'a pas pu être traitée. Veuillez vérifier l'adresse et recommencer.",
+  "bc12229513e269cc": "Weblate — Accès refusé",
+  "1bb1ec99a92769a4": "Accès refusé",
+  "8b52295075d32580": "Vous n'avez pas les droits pour accéder à cette page.",
+  "a4ccb033d77500d3": "Weblate — Page non trouvée",
+  "c2fe3801a1a54e5e": "Cette page est introuvable. Veuillez vérifier l'adresse ou utiliser un lien différent.",
+  "11144187ee735d85": "Weblate — Temps d'attente de la requête dépassé",
+  "3899475b81f2a2a9": "Temps d'attente de la requête dépassé",
+  "53c41eaec17da88f": "Le serveur n'a pas reçu votre requête dans le délai imparti. Veuillez recommencer.",
+  "4edb96331450bfb2": "Weblate — Téléversement trop long",
+  "911d363d6adfecd3": "Téléversement trop long",
+  "7c73b78faf082f6e": "Ce fichier dépasse la taille maximale autorisée pour le téléversement. Veuillez essayer avec un fichier plus petit.",
+  "f3c4898b3bc2dba4": "Weblate — Erreur du serveur",
+  "606450dbc7f63090": "Quelque chose s'est mal passé de notre côté. Veuillez recommencer utlérieurement."
 }
