@@ -10,5 +10,20 @@
   "20deef135140c70": "Licenca za GNU GPLv3+",
   "4a1d52c2255e9d7a": "Neispravan zahtjev",
   "a48e6272226de4a5": "Stranica nije pronađena",
-  "86c626d97ecbb2f0": "Greška servera"
+  "86c626d97ecbb2f0": "Greška servera",
+  "307ad05271e77333": "Weblate – Neispravan zahtjev",
+  "bc12229513e269cc": "Weblate – Pristup odbijen",
+  "1bb1ec99a92769a4": "Pristup odbijen",
+  "8b52295075d32580": "Nemaš prava za pristup ovoj stranici.",
+  "a4ccb033d77500d3": "Weblate – Stranica nije pronađena",
+  "11144187ee735d85": "Weblate – Prekoračeno vrijeme zahtjeva",
+  "3899475b81f2a2a9": "Prekoračeno vrijeme zahtjeva",
+  "53c41eaec17da88f": "Server nije primio toj zahtjev na vrijeme. Pokušaj ponovo.",
+  "4edb96331450bfb2": "Weblate – Prijenos je prevelik",
+  "911d363d6adfecd3": "Prijenos je prevelik",
+  "f3c4898b3bc2dba4": "Weblate – Greška servera",
+  "606450dbc7f63090": "Dogodila se greška na našoj strani. Pokušaj kasnije ponovo.",
+  "7c73b78faf082f6e": "Ova datoteka premašuje ograničenje prijenosa. Pokušaj s manjom datotekom.",
+  "c2fe3801a1a54e5e": "Nismo mogli pronaći ovu stranicu. Provjeri adresu ili slijedi jednu drugu poveznicu.",
+  "b690cbcef8d72380": "Nismo mogli obraditi tvoj zahtjev. Provjeri adresu i pokušaj ponovo."
 }
