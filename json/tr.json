@@ -10,5 +10,20 @@
   "20deef135140c70": "GNU GPLv3+ Lisanslı",
   "4a1d52c2255e9d7a": "İstek geçersiz",
   "a48e6272226de4a5": "Sayfa bulunamadı",
-  "86c626d97ecbb2f0": "Sunucu sorunu"
+  "86c626d97ecbb2f0": "Sunucu sorunu",
+  "307ad05271e77333": "Weblate — Bozuk istek",
+  "b690cbcef8d72380": "İsteğiniz işlenemedi. Adresi kontrol edip yeniden deneyin.",
+  "bc12229513e269cc": "Weblate — Erişim reddedildi",
+  "1bb1ec99a92769a4": "Erişim reddedildi",
+  "8b52295075d32580": "Bu sayfaya erişme izniniz yok.",
+  "a4ccb033d77500d3": "Weblate — Sayfa bulunamadı",
+  "c2fe3801a1a54e5e": "Bu sayfayı bulunamadı. Adresi kontrol edin ya da farklı bir bağlantı açın.",
+  "11144187ee735d85": "Weblate — İstek zaman aşımına uğradı",
+  "3899475b81f2a2a9": "İstek zaman aşımına uğradı",
+  "53c41eaec17da88f": "Sunucu isteğinizi zamanında almadı. Lütfen yeniden deneyin.",
+  "4edb96331450bfb2": "Weblate — Yükleme çok büyük",
+  "911d363d6adfecd3": "Yükleme çok büyük",
+  "7c73b78faf082f6e": "Bu dosyanın boyutu yükleme sınırını aşıyor. Lütfen daha küçük bir dosya deneyin.",
+  "f3c4898b3bc2dba4": "Weblate — Sunucu sorunu",
+  "606450dbc7f63090": "Bizim tarafımızda bir sorun çıktı. Lütfen bir süre sonra yeniden deneyin."
 }
