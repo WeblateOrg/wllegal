@@ -10,5 +10,20 @@
   "20deef135140c70": "Udgivet under GNU GPLv3+",
   "4a1d52c2255e9d7a": "Fejlagtig forespørgsel",
   "a48e6272226de4a5": "Side ikke fundet",
-  "86c626d97ecbb2f0": "Serverfejl"
+  "86c626d97ecbb2f0": "Serverfejl",
+  "307ad05271e77333": "Weblate — Fejlagtig forespørgsel",
+  "b690cbcef8d72380": "Vi kunne ikke behandle din forespørgsel. Kontrollér adressen, og prøv igen.",
+  "bc12229513e269cc": "Weblate — Adgang nægtet",
+  "1bb1ec99a92769a4": "Adgang nægtet",
+  "8b52295075d32580": "Du har ikke adgang til denne side.",
+  "a4ccb033d77500d3": "Weblate — Side ikke fundet",
+  "c2fe3801a1a54e5e": "Vi kunne ikke finde siden. Kontrollér adressen, eller følg et andet link.",
+  "11144187ee735d85": "Weblate — Tidsgrænsen for forespørgslen blev overskredet",
+  "3899475b81f2a2a9": "Tidsgrænsen for forespørgslen blev overskredet",
+  "53c41eaec17da88f": "Serveren modtog ikke din forespørgsel i tide. Prøv igen.",
+  "4edb96331450bfb2": "Weblate — Filen er for stor",
+  "911d363d6adfecd3": "Filen er for stor",
+  "7c73b78faf082f6e": "Filen er større end tilladt. Prøv at uploade en mindre fil.",
+  "f3c4898b3bc2dba4": "Weblate — Serverfejl",
+  "606450dbc7f63090": "Der opstod en fejl hos os. Prøv igen senere."
 }
